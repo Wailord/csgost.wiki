@@ -1,4 +1,3 @@
-- Add status text (ie 34 records found, no records found)
 - Add team icons
   - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
 - Add team database
@@ -22,3 +21,4 @@
 - Fix team sorting (treat uppercase and lowercase the same)
 - Add TSM (oops)
 - Add Favicons; maybe logo somewhere?
+- Add status text (ie 34 records found, no records found)
