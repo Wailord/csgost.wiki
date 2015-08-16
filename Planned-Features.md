@@ -3,5 +3,18 @@
 - Add team icons
   - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
 - Add TSM (oops)
+- Add team database
+  - Teams should have:
+    - Names
+    - HLTV urls
+    - Last active roster
+- Adjust matches database
+  - Reinsert all records and let Mongo handle the id system itself
+  - Have HLTV id as a separate field
+- Add player database
+  - Players should have:
+    - Names
+    - HLTV id
+    - Rank
 - Fix team sorting (treat uppercase and lowercase the same)
-- Build team ranker and assign points
+- Build team ranker (player ranker) and assign points
