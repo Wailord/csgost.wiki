@@ -14,6 +14,7 @@
     - HLTV id
     - Rank
 - Build team ranker (player ranker) and assign points
+- Parse HLTV natively instead of relying on a python and cron process
 
 **Completed:**
 - Bold winners of matches
