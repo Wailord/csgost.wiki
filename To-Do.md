@@ -1,8 +1,6 @@
 - Add Favicons; maybe logo somewhere?
-- Bold winners of matches
 - Add team icons
   - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
-- Add TSM (oops)
 - Add team database
   - Teams should have:
     - Names
@@ -16,5 +14,9 @@
     - Names
     - HLTV id
     - Rank
-- Fix team sorting (treat uppercase and lowercase the same)
 - Build team ranker (player ranker) and assign points
+
+**Completed:**
+- Bold winners of matches
+- Fix team sorting (treat uppercase and lowercase the same)
+- Add TSM (oops)
