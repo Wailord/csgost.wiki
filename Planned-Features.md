@@ -1,1 +1,6 @@
-Work in progress!
+- Add Favicons; maybe logo somewhere?
+- Bold winners of matches
+- Add team icons
+- Add TSM (oops)
+- Fix team sorting (treat uppercase and lowercase the same)
+- Build team ranker and assign points
