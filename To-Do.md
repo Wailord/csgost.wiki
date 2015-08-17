@@ -1,4 +1,8 @@
-- Paginate
+**In-Progress**
+- Parse HLTV natively instead of relying on a python and cron process
+  - Everything is being parsed successfully now; just gotta push it up to a db
+
+**To-Do**
 - Add team icons
   - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
 - Add team database
@@ -15,7 +19,6 @@
     - HLTV id
     - Rank
 - Build team ranker (player ranker) and assign points
-- Parse HLTV natively instead of relying on a python and cron process
 
 **Completed:**
 - Bold winners of matches
@@ -23,3 +26,4 @@
 - Add TSM (oops)
 - Add Favicons; maybe logo somewhere?
 - Add status text (ie 34 records found, no records found)
+- Paginate
