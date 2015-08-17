@@ -1,6 +1,7 @@
 **In-Progress**
 - Parse HLTV natively instead of relying on a python and cron process
-  - Everything is being parsed successfully now; just gotta push it up to a db
+  - This needs refactored to rely on simply check matchID pages and ignoring the HLTV match listings altogether
+  - Everything is being parsed successfully now (the old way, see above); just gotta push it up to a db
 
 **To-Do**
 - Add team icons
