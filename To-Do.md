@@ -1,6 +1,7 @@
 **In-Progress**
 
 **To-Do**
+- Implement server-side pagination so things are fast again (https://github.com/begriffs/angular-paginate-anything)
 - Strikethrough teams that lost (in addition to red coloring)
 - Have win % for selected teams displayed
   - Maybe win% as T, win% as CT as well?
