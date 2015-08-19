@@ -1,13 +1,11 @@
 **In-Progress**
-- Add a separate API call for abbreviated information (date, event, teams, score) so we don't have to give way more info than is wanted
+- Add team icons
+  - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
 
 **To-Do**
 - Implement server-side pagination so things are fast again (https://github.com/begriffs/angular-paginate-anything)
-- Strikethrough teams that lost (in addition to red coloring)
 - Have win % for selected teams displayed
   - Maybe win% as T, win% as CT as well?
-- Add team icons
-  - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
 - Add team database
   - Teams should have:
     - Names
@@ -32,3 +30,5 @@
 - Adjust matches database
   - Reinsert all records and let Mongo handle the id system itself
   - Have HLTV id as a separate field
+- Add a separate API call for abbreviated information (date, event, teams, score) so we don't have to give way more info than is wanted
+- Strikethrough teams that lost (in addition to red coloring)
