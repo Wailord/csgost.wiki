@@ -1,4 +1,5 @@
 **In-Progress**
+- Switch over the parser to use the recent matches list instead of the stats page; if we can take player stats from a game, do so, otherwise do not
 - Add team icons
   - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
   - Pull in data from the HLTV results page to get a lot more data in the database
