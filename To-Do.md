@@ -19,7 +19,7 @@
     - Rank
 - Build team ranker (player ranker) and assign points
 
-**Completed:**
+**Completed**
 - Bold winners of matches
 - Fix team sorting (treat uppercase and lowercase the same)
 - Add TSM (oops)
