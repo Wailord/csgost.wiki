@@ -1,4 +1,5 @@
 **In-Progress**
+- Add a separate API call for abbreviated information (date, event, teams, score) so we don't have to give way more info than is wanted
 
 **To-Do**
 - Implement server-side pagination so things are fast again (https://github.com/begriffs/angular-paginate-anything)
