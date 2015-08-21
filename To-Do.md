@@ -8,17 +8,25 @@
 - Implement server-side pagination so things are fast again (https://github.com/begriffs/angular-paginate-anything)
 - Have win % for selected teams displayed
   - Maybe win% as T, win% as CT as well?
-- Add team database
+- Add team collection
   - Teams should have:
     - Names
     - HLTV urls
     - Last active roster
-- Add player database
+- Add player collection
   - Players should have:
     - Names
     - HLTV id
     - Rank
 - Build team ranker (player ranker) and assign points
+- Add a bet_matches collection
+  - A bet_match should have:
+    - HLTV id
+    - team1 id
+    - team2 id
+    - date
+    - $ on team 1
+    - $ on team 2
 
 **Completed**
 - Bold winners of matches
