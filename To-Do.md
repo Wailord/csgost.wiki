@@ -1,6 +1,4 @@
 **In-Progress**
-- Switch over the parser to use the recent matches list instead of the stats page; if we can take player stats from a game, do so, otherwise do not
-- Refactor this terrible layout hltvparset
 
 **To-Do**
 - Add team icons
@@ -28,6 +26,7 @@
     - date
     - $ on team 1
     - $ on team 2
+- Add checkboxes for players that must have played for a team (ie only select nV games in which kennyS played)
 
 **Completed**
 - Bold winners of matches
@@ -43,3 +42,5 @@
   - Have HLTV id as a separate field
 - Add a separate API call for abbreviated information (date, event, teams, score) so we don't have to give way more info than is wanted
 - Strikethrough teams that lost (in addition to red coloring)
+- Switch over the parser to use the recent matches list instead of the stats page; if we can take player stats from a game, do so, otherwise do not
+- Refactor this terrible layout hltvparser (this will always need done)
