@@ -1,10 +1,11 @@
 **In-Progress**
+- Have win % for selected teams displayed
+  - Maybe win% as T, win% as CT as well?
+    - General stats are there, not T/CT specific yet
 
 **To-Do**
 - Implement server-side pagination so things are fast again (https://github.com/begriffs/angular-paginate-anything)
 - Sorting doesn't always work correctly, boo
-- Have win % for selected teams displayed
-  - Maybe win% as T, win% as CT as well?
 - Add team collection
   - Teams should have:
     - Names
