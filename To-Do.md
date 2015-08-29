@@ -1,6 +1,4 @@
 **In-Progress**
-- Add team icons
-  - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
 
 **To-Do**
 - Implement server-side pagination so things are fast again (https://github.com/begriffs/angular-paginate-anything)
@@ -44,3 +42,5 @@
 - Strikethrough teams that lost (in addition to red coloring)
 - Switch over the parser to use the recent matches list instead of the stats page; if we can take player stats from a game, do so, otherwise do not
 - Refactor this terrible layout hltvparser (this will always need done)
+- Add team icons (this is done, but will be an ongoing thing)
+  - This should be based on the HLTV team id, and the images will be hand-saved and resized locally
